@@ -57,3 +57,24 @@ See the [Usage Guide](https://npatch.nkbe.top/en/guide/usage.html) for detailed 
 ## License
 
 NPatch is licensed under the **GNU General Public License v3 (GPL-3)** (http://www.gnu.org/copyleft/gpl.html).
+
+
+## Code Style
+
+NPatch follows standard code style conventions:
+
+- **Java**: Google Java Format (enforced by `spotless`)
+- **Kotlin**: ktlint with `.editorconfig`
+- **SQL**: Uppercase keywords, 2-space indent, trailing commas
+
+### Check & Fix
+```bash
+# Check style
+./mvnw spotless:check
+
+# Auto-fix
+./mvnw spotless:apply
+
+# Static analysis
+./mvnw checkstyle:check pmd:check spotbugs:check
+```
